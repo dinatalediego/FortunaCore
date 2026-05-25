@@ -1,0 +1,8 @@
+scenario_name,description,economic_logic
+recession,Global recession with risk-off positioning,"Equities fall, rates decline, cash/treasuries cushion losses"
+inflation_shock,Inflation rebounds above expectations,"Rates rise, long duration assets suffer, commodities may help"
+rate_shock_up_100bps,Unexpected 100 bps rate hike,Duration and real estate are pressured
+rate_cut,Central banks cut rates faster than expected,"Duration and growth assets benefit, cash reinvestment risk rises"
+fx_devaluation,Local currency depreciates strongly,Foreign currency assets protect value; local liabilities reprice
+equity_crash,Broad equity market selloff,High beta equities drive portfolio drawdown
+credit_spread_widening,Corporate credit stress,High yield and private credit face mark-to-market losses

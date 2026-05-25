@@ -1,0 +1,5 @@
+date,decision_type,asset_id,action,rationale,approved_by,status,outcome_30d,outcome_90d,notes
+2026-04-01,rebalance,SPY,reduce,Equity valuation risk and high concentration,committee,approved,-0.012,0.018,Good risk reduction
+2026-04-08,allocation,BIL,increase,Higher cash yield and defensive positioning,cio,approved,0.002,0.007,Improved liquidity
+2026-04-15,risk,QQQ,hedge,High beta exposure to technology,committee,pending,0.0,0.0,Monitor hedge cost
+2026-05-01,real_estate,RE_LIMA_001,hold,Strong occupancy but moderate liquidity,cio,approved,0.0,0.0,Review valuation quarterly

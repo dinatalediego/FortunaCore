@@ -1,0 +1,5 @@
+property_id,country,city,district,property_type,sqm,market_value_usd,monthly_rent_usd,occupancy_rate,cap_rate_market
+RE_LIMA_JM_001,Peru,Lima,Jesus Maria,Apartment,85,225000,1200,0.96,0.05
+RE_LIMA_MI_002,Peru,Lima,Miraflores,Apartment,120,420000,2350,0.98,0.055
+RE_LIMA_SI_003,Peru,Lima,San Isidro,Office,180,630000,3300,0.91,0.048
+RE_LIMA_BA_004,Peru,Lima,Barranco,Apartment,70,260000,1450,0.94,0.052

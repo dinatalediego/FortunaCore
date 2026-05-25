@@ -1,0 +1,9 @@
+rule_name,value,description
+base_currency,USD,Currency used for reporting
+risk_profile,moderate,Family Office risk appetite
+min_cash_exposure,0.08,Minimum cash allocation
+max_equity_exposure,0.45,Maximum public equity allocation
+max_single_asset_weight,0.10,Single-asset concentration limit
+max_private_assets_exposure,0.25,Private/illiquid exposure limit
+max_daily_var_95_pct,-0.025,Daily VaR tolerance
+investment_approval_required,true,Human approval required before action

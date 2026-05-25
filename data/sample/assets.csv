@@ -1,0 +1,9 @@
+asset_id,instrument_type,country,asset_class,currency,description
+SPY,ETF,US,Equity,USD,US Large Cap Equity
+QQQ,ETF,US,Equity,USD,US Growth Equity
+TLT,ETF,US,Fixed Income,USD,US Long Duration Bonds
+SHY,ETF,US,Fixed Income,USD,US Short Duration Bonds
+GLD,ETF,US,Commodity,USD,Gold
+VNQ,ETF,US,Real Estate,USD,US REITs
+EPU,ETF,Peru,Equity,USD,Peru Equity Proxy
+USD_PEN,FX,Peru,Currency,PEN,US Dollar / Peruvian Sol
